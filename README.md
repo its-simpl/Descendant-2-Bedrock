@@ -1,4 +1,4 @@
-# Descendant-2-Bedrock
+# Descendant 2 Bedrock
 Descendant 2 Bedrock is a port and expantion of Descendant to Minecraft Bedrock Edition and Minecraft Education Edition.
 The original can be found here:
 https://discord.com/channels/1368717064893759599/1463963908653187381/1463963908653187381
